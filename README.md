@@ -61,6 +61,7 @@ A curated list of **53+** awesome React resources, libraries, tools and projects
 - [Material UI](https://github.com/mui/material-ui) — React components implementing Google's Material Design.
 - [Ant Design](https://github.com/ant-design/ant-design) — Enterprise-class UI design language and React components.
 - [Chakra UI](https://github.com/chakra-ui/chakra-ui) — Simple, modular and accessible component library.
+- [Markstream React](https://github.com/Simon-He95/markstream-vue) — Streaming-friendly Markdown renderer for React with progressive Mermaid support and streaming diff code blocks.
 - [Mantine](https://github.com/mantinedev/mantine) — Fully featured React components library with hooks.
 - [Radix UI](https://github.com/radix-ui/primitives) — Unstyled, accessible UI primitives for React.
 - [shadcn/ui](https://github.com/shadcn-ui/ui) — Beautifully designed components you can copy and paste.
